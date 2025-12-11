@@ -1,7 +1,4 @@
-# MicroCat.1（MicroPython 搭載 LTE Cat.1 bis 通信モジュール一体基板）
-
-MicroCat.1 は、MicroPython を搭載した Raspberry Pi Pico 2 互換の LTE Cat.1 bis 通信モジュール一体基板です。  
-このリポジトリでは、MicroCat.1 の技術資料やセットアップ手順などを公開しています。
+# 目次
 
 ## ハードウェア
   1. [外形図](ハードウェア#1-外形図)  
