@@ -13,7 +13,7 @@
 
 ## [ファームウェア](ファームウェア)
   + [MicroPython](MicroPython)  
-  + [ライセンス](../main?tab=License-1-ov-file)  
+  + [ライセンス](../tree/main?tab=License-1-ov-file)  
 本製品はオープンソースソフトウェアを使用しています。  
 ライセンスについては次のファイルを確認してください。  
 [LICENSE.md](../main/LICENSE.md)
