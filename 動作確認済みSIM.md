@@ -8,13 +8,13 @@
 
 # 接続設定
 
-ファームウェアに含まれる MicroPython の `SIM7672` ライブラリで LTE に接続します。  
+ファームウェアに含まれる MicroPython の `microcat1` ライブラリで LTE に接続します。  
 `connect()` の `apn` / `user` / `key`（パスワード）には、使用する SIM の設定を入れてください。
 
 ```python
-import SIM7672
+import microcat1
 
-m = SIM7672.modem()
+m = microcat1.modem()
 m.active(True)
 m.connect(apn='「APN」', user='「ユーザー名」', key='「パスワード」')
 ```
@@ -24,9 +24,9 @@ m.connect(apn='「APN」', user='「ユーザー名」', key='「パスワード
 例. SORACOM Air を利用する場合
 
 ```python
-import SIM7672
+import microcat1
 
-m = SIM7672.modem()
+m = microcat1.modem()
 m.active(True)
 m.connect(apn='soracom.io', user='sora', key='sora')
 ```
@@ -34,13 +34,13 @@ m.connect(apn='soracom.io', user='sora', key='sora')
 PPP の認証方式は、通常は指定しなくても自動で対応します（CHAP / PAP）。  
 特定の認証方式に固定したい場合は `security` を指定してください。
 
-- `security=SIM7672.PPP.SEC_CHAP` … CHAP のみ
-- `security=SIM7672.PPP.SEC_PAP` … PAP のみ
-- `security=SIM7672.PPP.SEC_NONE` … 認証なし
+- `security=microcat1.SEC_CHAP` … CHAP のみ
+- `security=microcat1.SEC_PAP` … PAP のみ
+- `security=microcat1.SEC_NONE` … 認証なし
 
 ```python
-m.connect(apn='soracom.io', user='sora', key='sora', security=SIM7672.PPP.SEC_CHAP)
+m.connect(apn='soracom.io', user='sora', key='sora', security=microcat1.SEC_CHAP)
 ```
 
 接続できたら `m.ifconfig()` で割り当てられた IP アドレスを確認できます。  
-`SIM7672` ライブラリの詳細は [ソフトウェア](ソフトウェア#2-ライブラリ) を参照してください。
+`microcat1` ライブラリの詳細は [ソフトウェア](ソフトウェア#2-ライブラリ) を参照してください。
