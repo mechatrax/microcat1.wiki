@@ -1,10 +1,14 @@
 # 動作確認済み SIM
 
-2026年6月19日時点で動作確認済みのデータ通信専用 SIM です。
+2026年6月30日時点で動作確認済みのデータ通信専用 SIM です。
 
-| キャリア/MVNO | URL |
+| キャリア/MVNO | 備考 |
 |:---|:---|
-| SORACOM Air | https://soracom.jp/services/air/ |
+| SORACOM Air（plan01s、plan-K2） | [SORACOM Air](https://soracom.jp/services/air/) |
+| ソフトバンク M2M 定額データ通信プラン 4G | ※ [同社 IoT 認証を取得しているモジュール](https://www.softbank.jp/business/service/iot/module/)のみ利用可能 |
+| 固定IPアドレスMVNO イプシム | [イプシム](https://ipsim.net/) |
+| NTTコミュニケーションズ IoT Connect Mobile(R) Type S | [IoT Connect Mobile](https://www.ntt.com/business/sdpf.html) |
+| 1NCE IoT フラットレート | [1NCE](https://1nce.com/) |
 
 # 接続設定
 
